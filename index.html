@@ -1,0 +1,875 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ukka 現場手帖 2026</title>
+<meta name="description" content="ukkaの2026年1〜5月の現場62件に「参戦」スタンプを押して、自分の現場記録と推し色リザルト画像を作れる手帖です。">
+<meta property="og:title" content="ukka 現場手帖 2026">
+<meta property="og:description" content="2026年1〜5月・全62現場。行った現場にスタンプを押して、推し色リザルトを作ろう。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://sutapurokirakira.github.io/ukka-genba-2026/">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#ff7eb6">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  color-scheme:light;
+  --pink:#ff5c9e; --pink-soft:#ff8fbc; --pink-pale:#ffe3ef; --pink-bg:#fff5f9;
+  --ink:#5b3a4a; --ink-soft:#9a7285; --line:#ffd3e4;
+  --mint:#7fe3c3; --sky:#8fd3ff; --lemon:#ffe066; --lav:#c9b6ff; --peach:#ffb38a;
+  --card:#ffffff;
+  --shadow:0 6px 0 rgba(255,92,158,.14), 0 14px 28px rgba(255,92,158,.10);
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"M PLUS Rounded 1c","Hiragino Maru Gothic ProN",sans-serif;color:var(--ink);
+  background:
+    radial-gradient(circle at 8% 4%, rgba(143,211,255,.35) 0 90px, transparent 91px),
+    radial-gradient(circle at 94% 12%, rgba(255,224,102,.4) 0 70px, transparent 71px),
+    radial-gradient(circle at 88% 62%, rgba(201,182,255,.30) 0 110px, transparent 111px),
+    radial-gradient(circle at 4% 78%, rgba(127,227,195,.30) 0 90px, transparent 91px),
+    linear-gradient(180deg,#fff0f6 0%,var(--pink-bg) 320px,#fffafd 100%);
+  min-height:100vh}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer}
+a{color:#e0447f}
+.wrap{max-width:880px;margin:0 auto;padding:0 14px 110px}
+
+/* hero */
+.hero{position:relative;text-align:center;padding:34px 10px 8px;overflow:visible}
+.cloud{position:absolute;background:#fff;border-radius:999px;opacity:.95;pointer-events:none}
+.cloud::before,.cloud::after{content:"";position:absolute;background:#fff;border-radius:50%}
+.cloud.c1{width:110px;height:34px;left:-6px;top:26px}
+.cloud.c1::before{width:52px;height:52px;left:16px;top:-26px}
+.cloud.c1::after{width:38px;height:38px;right:14px;top:-18px}
+.cloud.c2{width:88px;height:28px;right:-2px;top:78px}
+.cloud.c2::before{width:42px;height:42px;left:12px;top:-20px}
+.cloud.c2::after{width:30px;height:30px;right:12px;top:-14px}
+.star{position:absolute;color:var(--lemon);pointer-events:none;text-shadow:0 2px 0 rgba(240,180,0,.35);line-height:1}
+.ribbon{display:inline-block;background:linear-gradient(90deg,var(--pink-soft),var(--pink));color:#fff;
+  font-weight:800;font-size:13px;letter-spacing:.14em;padding:6px 22px;border-radius:999px;
+  box-shadow:0 4px 0 rgba(224,68,127,.45);position:relative;z-index:1}
+.hero h1{margin:14px 0 4px;font-size:clamp(38px,10vw,62px);font-weight:800;letter-spacing:.02em;line-height:1.12;position:relative;z-index:1}
+.hero h1 .ukka{color:var(--pink);text-shadow:3px 3px 0 #ffd3e4}
+.hero h1 .year{color:#38b6d3;text-shadow:3px 3px 0 #d6f2fb}
+.hero .sub{margin:6px auto 0;max-width:560px;color:var(--ink-soft);font-weight:500;font-size:14.5px;line-height:1.75;position:relative;z-index:1}
+.dots{display:flex;gap:9px;justify-content:center;margin:16px 0 4px}
+.dots i{width:17px;height:17px;border-radius:50%;border:2.5px solid #fff;box-shadow:0 2px 6px rgba(91,58,74,.18)}
+
+/* member card */
+.member-card{background:var(--card);border:3px solid var(--line);border-radius:28px;box-shadow:var(--shadow);
+  padding:18px 18px 16px;margin:20px 0 14px;position:relative}
+.member-card::before{content:"♡";position:absolute;top:-16px;right:22px;background:var(--pink);color:#fff;
+  width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font-size:17px;border:3px solid #fff;
+  box-shadow:0 4px 10px rgba(255,92,158,.4)}
+.mc-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.mc-grid label{display:block;font-size:12.5px;font-weight:800;color:var(--pink);letter-spacing:.06em;margin-bottom:6px}
+.mc-grid input,.mc-grid select{width:100%;min-height:48px;border:2.5px solid var(--line);border-radius:16px;
+  padding:10px 14px;background:#fffafd;font-weight:700;outline:none;appearance:none}
+.mc-grid select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9'%3E%3Cpath d='M1 1l6 6 6-6' fill='none' stroke='%23ff5c9e' stroke-width='2.5' stroke-linecap='round'/%3E%3C/svg%3E");
+  background-repeat:no-repeat;background-position:right 14px center;padding-right:38px}
+.mc-grid input:focus,.mc-grid select:focus{border-color:var(--pink-soft);box-shadow:0 0 0 4px var(--pink-pale)}
+.oshi-line{display:flex;align-items:center;gap:9px;margin-top:13px;font-size:13.5px;font-weight:700;color:var(--ink-soft);flex-wrap:wrap}
+.oshi-dot{width:20px;height:20px;border-radius:50%;border:2.5px solid #fff;box-shadow:0 0 0 2px var(--line);background:var(--pink);flex:none}
+.oshi-line b{color:var(--ink)}
+
+/* stat strip */
+.stat-strip{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:0 0 16px}
+.stat{background:var(--card);border:3px solid var(--line);border-radius:22px;text-align:center;padding:12px 4px 10px;box-shadow:var(--shadow)}
+.stat .num{font-size:30px;font-weight:800;line-height:1;color:var(--pink)}
+.stat:nth-child(2) .num{color:#1fbfa5}
+.stat:nth-child(3) .num{color:#8b6fe8}
+.stat .lab{font-size:11.5px;font-weight:800;color:var(--ink-soft);margin-top:5px;letter-spacing:.04em}
+.of-line{text-align:center;font-size:13px;font-weight:700;color:var(--ink-soft);margin:-4px 0 14px}
+
+/* tabs */
+nav.tabs{position:sticky;top:10px;z-index:50;display:grid;grid-template-columns:repeat(3,1fr);gap:6px;
+  background:rgba(255,255,255,.92);backdrop-filter:blur(8px);border:3px solid var(--line);
+  border-radius:999px;padding:6px;box-shadow:var(--shadow);margin-bottom:18px}
+nav.tabs button{border:0;background:transparent;border-radius:999px;min-height:46px;font-weight:800;
+  font-size:14.5px;color:var(--ink-soft);transition:background .15s,color .15s}
+nav.tabs button[aria-selected="true"]{background:linear-gradient(90deg,var(--pink-soft),var(--pink));color:#fff;
+  box-shadow:0 4px 0 rgba(224,68,127,.4)}
+.panel{display:none}
+.panel.active{display:block;animation:pop .25s ease}
+@keyframes pop{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.panel.active{animation:none}html{scroll-behavior:auto}}
+
+/* filters */
+.filters{background:var(--card);border:3px solid var(--line);border-radius:26px;box-shadow:var(--shadow);padding:16px;margin-bottom:8px}
+.filters .row{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}
+.filters input[type="search"],.filters select{width:100%;min-height:48px;border:2.5px solid var(--line);border-radius:16px;
+  padding:10px 14px;background:#fffafd;font-weight:700;outline:none;appearance:none}
+.filters select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9'%3E%3Cpath d='M1 1l6 6 6-6' fill='none' stroke='%23ff5c9e' stroke-width='2.5' stroke-linecap='round'/%3E%3C/svg%3E");
+  background-repeat:no-repeat;background-position:right 14px center;padding-right:38px}
+.filters input:focus,.filters select:focus{border-color:var(--pink-soft);box-shadow:0 0 0 4px var(--pink-pale)}
+.seg{display:grid;grid-template-columns:1fr 1fr;gap:6px;background:var(--pink-pale);border-radius:999px;padding:5px;margin-top:12px}
+.seg button{border:0;background:transparent;border-radius:999px;min-height:42px;font-weight:800;color:var(--ink-soft);font-size:14px}
+.seg button[aria-pressed="true"]{background:#fff;color:var(--pink);box-shadow:0 3px 8px rgba(255,92,158,.25)}
+.count-line{font-size:12.5px;font-weight:700;color:var(--ink-soft);text-align:center;margin:12px 0 4px}
+
+/* month + events */
+.month{margin-top:26px}
+.month-head{display:flex;align-items:center;gap:12px;margin-bottom:12px}
+.m-badge{flex:none;width:58px;height:58px;border-radius:50%;display:grid;place-items:center;text-align:center;
+  color:#fff;font-weight:800;font-size:23px;line-height:.95;border:3px solid #fff;box-shadow:0 5px 12px rgba(91,58,74,.18)}
+.m-badge small{font-size:11px;display:block}
+.month-head h3{margin:0;font-size:19px;font-weight:800}
+.month-head h3 small{display:block;font-size:12px;color:var(--ink-soft);font-weight:700;margin-top:2px}
+.m-count{margin-left:auto;background:var(--pink-pale);color:#e0447f;font-weight:800;font-size:12.5px;
+  padding:6px 13px;border-radius:999px;white-space:nowrap}
+.timeline{display:grid;gap:10px}
+.event{display:flex;gap:12px;align-items:stretch;background:var(--card);border:3px solid #ffe9f2;
+  border-radius:22px;padding:13px 13px 13px 15px;box-shadow:0 4px 0 rgba(255,92,158,.07);position:relative;overflow:hidden}
+.event.checked{border-color:var(--pink-soft);background:linear-gradient(180deg,#fff,#fff7fb)}
+.event .date{flex:none;width:46px;text-align:center;padding-top:2px}
+.event .date .d{font-size:25px;font-weight:800;line-height:1}
+.event .date .w{font-size:11.5px;font-weight:800;color:var(--ink-soft)}
+.event .date .w.sun{color:#f0567a}.event .date .w.sat{color:#38a8d3}
+.event .body{flex:1;min-width:0}
+.event .title{font-weight:800;font-size:15px;line-height:1.5;word-break:break-word}
+.badge{display:inline-block;vertical-align:2px;margin-left:8px;background:#e3f6ff;color:#1d84ad;
+  font-size:10.5px;font-weight:800;padding:2px 9px;border-radius:999px}
+.event .meta{font-size:12.5px;color:var(--ink-soft);font-weight:500;line-height:1.65;margin-top:3px;word-break:break-word}
+.event .meta .pref{color:#e0447f;font-weight:800}
+.event .meta a{font-weight:700;text-decoration:none;border-bottom:2px dotted var(--pink-soft);padding:2px 0}
+.note-line{font-size:12px;color:var(--ink-soft);line-height:1.6;margin-top:3px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.chip{display:inline-flex;align-items:center;gap:6px;background:#fff5f9;border:2px solid var(--line);
+  border-radius:999px;padding:3px 11px 3px 6px;font-size:11.5px;font-weight:800}
+.chip i{width:13px;height:13px;border-radius:50%;border:2px solid #fff;box-shadow:0 0 0 1.5px var(--line)}
+.stamp{flex:none;align-self:center;width:72px;height:72px;border-radius:50%;border:3.5px dashed var(--pink-soft);
+  background:#fff;color:var(--pink-soft);font-weight:800;font-size:16px;line-height:1.15;padding:0;
+  display:grid;place-items:center;transition:transform .12s}
+.stamp small{display:block;font-size:9.5px;letter-spacing:.08em;font-weight:800}
+.stamp:active{transform:scale(.93)}
+.event.checked .stamp{border:3.5px solid var(--pink);background:radial-gradient(circle at 35% 30%,#ff9ec4,var(--pink));
+  color:#fff;transform:rotate(-9deg);box-shadow:0 6px 14px rgba(255,92,158,.45),inset 0 0 0 3px rgba(255,255,255,.55)}
+.event.just-stamped .stamp{animation:stampIn .38s cubic-bezier(.2,2.2,.4,1)}
+@keyframes stampIn{0%{transform:scale(2.1) rotate(8deg);opacity:0}60%{transform:scale(.92) rotate(-11deg);opacity:1}100%{transform:scale(1) rotate(-9deg)}}
+@media (prefers-reduced-motion:reduce){.event.just-stamped .stamp{animation:none}}
+.no-result,.empty-note{text-align:center;color:var(--ink-soft);font-weight:700;line-height:1.9;padding:34px 16px;
+  background:var(--card);border:3px dashed var(--line);border-radius:24px}
+
+/* stats panel */
+.card{background:var(--card);border:3px solid var(--line);border-radius:26px;box-shadow:var(--shadow);padding:20px 18px;margin-bottom:14px}
+.card h3{margin:0 0 14px;font-size:17px;font-weight:800}
+.card h3 .deco{color:var(--pink)}
+.big-summary{text-align:center;font-size:clamp(20px,5.6vw,27px);font-weight:800;line-height:1.5}
+.big-summary .hl{color:var(--pink)}
+.pref-bars{display:grid;gap:10px}
+.pref-bar{display:grid;grid-template-columns:86px 1fr 48px;align-items:center;gap:10px;font-size:13.5px;font-weight:800}
+.pref-bar .track{background:var(--pink-pale);border-radius:999px;height:16px;overflow:hidden}
+.pref-bar .fill{height:100%;border-radius:999px;background:linear-gradient(90deg,var(--pink-soft),var(--pink))}
+.pref-bar .pv{text-align:right;color:#e0447f}
+.month-chart{display:flex;align-items:flex-end;gap:12px;height:150px;padding:0 6px;border-bottom:3px solid var(--line)}
+.mc-col{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%}
+.mc-col .v{font-size:13px;font-weight:800;color:#e0447f;margin-bottom:4px;min-height:18px}
+.mc-col .bar{width:100%;max-width:56px;border-radius:12px 12px 4px 4px;
+  background:linear-gradient(180deg,var(--sky),#5db9e8)}
+.mc-col.zero .bar{background:#ffe9f2}
+.mc-labels{display:flex;gap:12px;padding:8px 6px 0}
+.mc-labels span{flex:1;text-align:center;font-size:12.5px;font-weight:800;color:var(--ink-soft)}
+.reset-zone{text-align:center;margin-top:22px}
+.reset-btn{border:3px solid var(--line);background:#fff;color:var(--ink-soft);font-weight:800;
+  border-radius:999px;min-height:48px;padding:10px 26px}
+.reset-btn.armed{border-color:#f0567a;color:#fff;background:#f0567a}
+
+/* result */
+.result-wrap{text-align:center}
+#resultCanvas{width:min(100%,430px);height:auto;border-radius:26px;border:3px solid var(--line);
+  box-shadow:var(--shadow);background:#fff5f9}
+.result-btns{display:grid;gap:10px;max-width:430px;margin:18px auto 0}
+.btn{border:0;border-radius:999px;min-height:54px;font-weight:800;font-size:15.5px;padding:12px 20px}
+.btn-share{background:linear-gradient(90deg,var(--pink-soft),var(--pink));color:#fff;box-shadow:0 5px 0 rgba(224,68,127,.45)}
+.btn-share:active{transform:translateY(3px);box-shadow:0 2px 0 rgba(224,68,127,.45)}
+.btn-sub{background:#fff;border:3px solid var(--line);color:#e0447f}
+.share-msg{min-height:22px;font-size:13px;font-weight:700;color:var(--ink-soft);margin-top:12px;line-height:1.7}
+.post-preview{max-width:430px;margin:14px auto 0;text-align:left;background:#fffafd;border:2.5px dashed var(--line);
+  border-radius:18px;padding:14px 16px;font-size:13px;line-height:1.8;white-space:pre-wrap;word-break:break-all;color:var(--ink)}
+
+footer{margin-top:38px;background:rgba(255,255,255,.75);border:3px solid #ffe9f2;border-radius:26px;padding:20px 20px 16px}
+footer h3{margin:0 0 10px;font-size:14.5px;font-weight:800;color:#e0447f}
+footer p,footer li{font-size:12.5px;line-height:1.85;color:var(--ink-soft);font-weight:500}
+footer ul{margin:0;padding-left:18px}
+footer .fin{text-align:center;margin-top:16px;font-weight:800;color:var(--pink);font-size:13.5px}
+@media (max-width:560px){
+  .mc-grid{grid-template-columns:1fr}
+  .event{gap:9px;padding:12px 11px}
+  .stamp{width:64px;height:64px;font-size:14.5px}
+  .event .date{width:38px}.event .date .d{font-size:21px}
+  .pref-bar{grid-template-columns:74px 1fr 44px}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="hero">
+    <span class="cloud c1"></span><span class="cloud c2"></span>
+    <span class="star" style="left:12%;top:64px;font-size:22px">★</span>
+    <span class="star" style="right:14%;top:20px;font-size:17px;color:#ff9ec4">★</span>
+    <span class="star" style="right:6%;top:118px;font-size:14px;color:#8fd3ff">★</span>
+    <span class="star" style="left:5%;top:130px;font-size:15px;color:#c9b6ff">★</span>
+    <div><span class="ribbon">♡ GENBA TECHO ♡</span></div>
+    <h1><span class="ukka">ukka</span> 現場手帖 <span class="year">2026</span></h1>
+    <p class="sub">2026年1月からラストワンマン「Final Chapter」（5月24日）までの全62現場。<br>
+    行った現場に「参戦」スタンプを押して、あなたの現場記録を完成させよう。</p>
+    <div class="dots" id="memberDots" aria-hidden="true"></div>
+  </header>
+
+  <section class="member-card" aria-label="あなたの情報">
+    <div class="mc-grid">
+      <div>
+        <label for="nameInput">なまえ（リザルト画像に入ります）</label>
+        <input id="nameInput" type="text" maxlength="20" placeholder="例：うっかー" autocomplete="off">
+      </div>
+      <div>
+        <label for="oshiSelect">推しメン</label>
+        <select id="oshiSelect"></select>
+      </div>
+    </div>
+    <div class="oshi-line">
+      <span class="oshi-dot" id="oshiDot"></span>
+      <span>推し色は <b id="oshiName">箱推し</b> の <b id="oshiColorLabel">ピンク</b> でリザルトを作ります</span>
+    </div>
+  </section>
+
+  <div class="stat-strip" aria-label="参戦サマリー">
+    <div class="stat"><div class="num" data-stat="count">0</div><div class="lab">参戦した現場</div></div>
+    <div class="stat"><div class="num" data-stat="days">0</div><div class="lab">日参加</div></div>
+    <div class="stat"><div class="num" data-stat="prefs">0</div><div class="lab">都道府県・地域</div></div>
+  </div>
+  <p class="of-line" data-stat="ofLine">62件中 0件に参戦</p>
+
+  <nav class="tabs" aria-label="表示切替">
+    <button type="button" data-tab="list" aria-selected="true">現場一覧</button>
+    <button type="button" data-tab="stats" aria-selected="false">集計</button>
+    <button type="button" data-tab="result" aria-selected="false">リザルト</button>
+  </nav>
+
+  <main>
+    <section class="panel active" id="panel-list">
+      <div class="filters">
+        <input type="search" id="searchInput" placeholder="現場名・会場・メンバーで探す" aria-label="検索">
+        <div class="row">
+          <select id="monthSelect" aria-label="月で絞り込み"><option value="">すべての月</option></select>
+          <select id="prefSelect" aria-label="都道府県・地域で絞り込み"><option value="">すべての地域</option></select>
+        </div>
+        <div class="seg" role="group" aria-label="表示対象">
+          <button type="button" id="tabAll" aria-pressed="true">すべての現場</button>
+          <button type="button" id="tabChecked" aria-pressed="false">参戦済みだけ</button>
+        </div>
+      </div>
+      <p class="count-line" id="countLine"></p>
+      <div id="eventList"></div>
+    </section>
+
+    <section class="panel" id="panel-stats">
+      <div class="card">
+        <p class="big-summary" data-stat="summaryLine">0現場 ／ 0日 ／ 0地域</p>
+      </div>
+      <div class="card">
+        <h3><span class="deco">♡</span> 都道府県・地域別</h3>
+        <div id="prefArea"></div>
+      </div>
+      <div class="card">
+        <h3><span class="deco">★</span> 月別（1〜5月）</h3>
+        <div id="monthChart"></div>
+      </div>
+      <div class="reset-zone">
+        <button type="button" class="reset-btn" id="resetBtn">記録をすべて消す</button>
+      </div>
+    </section>
+
+    <section class="panel" id="panel-result">
+      <div class="result-wrap">
+        <canvas id="resultCanvas" width="1080" height="1960" aria-label="2026年のリザルト画像プレビュー"></canvas>
+        <div class="result-btns">
+          <button type="button" class="btn btn-share" id="shareResult">画像とリンクを投稿</button>
+          <button type="button" class="btn btn-sub" id="savePng">PNG画像を保存</button>
+          <button type="button" class="btn btn-sub" id="copyText">投稿文をコピー</button>
+        </div>
+        <p class="share-msg" id="shareMsg" role="status"></p>
+        <div class="post-preview" id="postPreview" aria-label="投稿文プレビュー"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <h3>集計ルールとご注意</h3>
+    <ul>
+      <li>対象は2026年1月〜5月の現場です。ukkaは2026年5月24日のラストワンマンライブ「Final Chapter」（Kanadevia Hall）をもって解散したため、収録は5月まで・全62件です。</li>
+      <li>1公演＝1件で数えます。同日に昼・夜や1部・2部などがある場合は、それぞれ別の現場として数え、開演時刻の早い順（昼→夜）に並べています。</li>
+      <li>特典会のみのイベントは1件として数えます。メンバー個人の出演（生誕ソロライブ・舞台など）も収録しています。</li>
+      <li>香港公演（3件）は「香港」として1区分で集計し、リザルト画像では日本地図の外のバッジで表示します。</li>
+      <li>2026年12月17日時点で確認できた現場を収録しています。公式スケジュールや各主催者の発表をもとに集めましたが、取りこぼしや時刻・会場の表記ゆれがある可能性があります。各現場の「出典」リンクから元情報を確認できます。</li>
+      <li>スタンプ・なまえ・推しメンはこの端末のブラウザに保存されます。</li>
+    </ul>
+    <p class="fin">ukka 現場手帖 2026 ♡ 最後までありがとう</p>
+  </footer>
+</div>
+
+<script>
+var EVENTS = [{"date":"2026-01-10","members":[],"note":"ミニライブ＆特典会","prefecture":"神奈川県","source":"https://www.eventernote.com/events/459275","time":"13:00","title":"ukka フリーライブ2026 supported by クイーンズスクエア横浜 1回目","venue":"クイーンズスクエア横浜 1F クイーンズサークル"},{"date":"2026-01-10","members":[],"note":"ミニライブ＆特典会","prefecture":"神奈川県","source":"https://www.eventernote.com/events/459276","time":"16:30","title":"ukka フリーライブ2026 supported by クイーンズスクエア横浜 2回目","venue":"クイーンズスクエア横浜 1F クイーンズサークル"},{"date":"2026-01-12","members":["村星りじゅ","結城りな","葵るり"],"note":"特典会のみ。正式タイトル・開始時刻は未確認（参加者レポートによる。会場は同ビル内のファニコン）","prefecture":"東京都","source":"https://note.com/ebis9kroze/n/n30021d48c4d0","time":"","title":"ukka生誕衣装特典会","venue":"住友不動産原宿ビル"},{"date":"2026-01-18","members":[],"note":"対バンライブ","prefecture":"東京都","source":"https://ticketdive.com/event/shibuyaLuisantVol47","time":"12:30","title":"shibuya luisant Vol.47","venue":"渋谷WWW X"},{"date":"2026-01-24","members":[],"note":"対バンライブ（開演時刻はイベント全体の開演）","prefecture":"東京都","source":"https://www.eventernote.com/events/455561","time":"10:20","title":"『HYPE // VIBE 2026』 supported by bis in HERO GATE","venue":"代々木公園野外ステージ"},{"date":"2026-01-26","members":[],"note":"対バンライブ","prefecture":"東京都","source":"https://www.eventernote.com/events/461099","time":"19:00","title":"IDOL∞INFINITY 1周年SP","venue":"duo MUSIC EXCHANGE"},{"date":"2026-01-31","members":["芹澤もあ"],"note":"1部","prefecture":"東京都","source":"https://t.pia.jp/pia/ticketInformation.do?lotRlsCd=84309","time":"14:00","title":"芹澤もあ生誕ソロライブ「Moa’s 20th birthday party～2026～」","venue":"恵比寿ザ・ガーデンルーム"},{"date":"2026-01-31","members":["宮沢友"],"note":"2部","prefecture":"東京都","source":"https://eplus.jp/sf/detail/1775390001-P0030081P021001","time":"18:30","title":"宮沢友生誕ソロライブ「宮沢友生誕祭2026♡ えがおぱわーちゃん花のせぶんてぃーん!」","venue":"恵比寿ザ・ガーデンルーム"},{"date":"2026-02-11","members":["結城りな"],"note":"結城りな出演舞台（2月11日〜15日・全8公演）","prefecture":"東京都","source":"https://kohinatasetsu.bitfan.id/contents/333450","time":"19:00","title":"男〆天魚公演 vol.10『ふくせんさんと、かいしゅうさん』","venue":"ザ・ポケット（中野）"},{"date":"2026-02-12","members":["結城りな"],"note":"結城りな出演舞台（昼公演）","prefecture":"東京都","source":"https://kohinatasetsu.bitfan.id/contents/333450","time":"14:00","title":"男〆天魚公演 vol.10『ふくせんさんと、かいしゅうさん』","venue":"ザ・ポケット（中野）"},{"date":"2026-02-12","members":["結城りな"],"note":"結城りな出演舞台（夜公演）","prefecture":"東京都","source":"https://kohinatasetsu.bitfan.id/contents/333450","time":"19:00","title":"男〆天魚公演 vol.10『ふくせんさんと、かいしゅうさん』","venue":"ザ・ポケット（中野）"},{"date":"2026-02-13","members":["結城りな"],"note":"結城りな出演舞台","prefecture":"東京都","source":"https://kohinatasetsu.bitfan.id/contents/333450","time":"19:00","title":"男〆天魚公演 vol.10『ふくせんさんと、かいしゅうさん』","venue":"ザ・ポケット（中野）"},{"date":"2026-02-14","members":["結城りな"],"note":"結城りな出演舞台（昼公演）","prefecture":"東京都","source":"https://kohinatasetsu.bitfan.id/contents/333450","time":"13:00","title":"男〆天魚公演 vol.10『ふくせんさんと、かいしゅうさん』","venue":"ザ・ポケット（中野）"},{"date":"2026-02-14","members":["結城りな"],"note":"結城りな出演舞台（夜公演）","prefecture":"東京都","source":"https://kohinatasetsu.bitfan.id/contents/333450","time":"18:00","title":"男〆天魚公演 vol.10『ふくせんさんと、かいしゅうさん』","venue":"ザ・ポケット（中野）"},{"date":"2026-02-15","members":["結城りな"],"note":"結城りな出演舞台（昼公演）","prefecture":"東京都","source":"https://kohinatasetsu.bitfan.id/contents/333450","time":"12:00","title":"男〆天魚公演 vol.10『ふくせんさんと、かいしゅうさん』","venue":"ザ・ポケット（中野）"},{"date":"2026-02-15","members":["結城りな"],"note":"結城りな出演舞台（千秋楽）","prefecture":"東京都","source":"https://kohinatasetsu.bitfan.id/contents/333450","time":"16:00","title":"男〆天魚公演 vol.10『ふくせんさんと、かいしゅうさん』","venue":"ザ・ポケット（中野）"},{"date":"2026-02-22","members":[],"note":"ミニライブ＆特典会","prefecture":"千葉県","source":"https://ukka.tokyo/schedule/4730?ym=202602&category=","time":"12:30","title":"＜TOWER RECORDS mini 舞浜イクスピアリ店＞オープン記念 ukka フリーライブ 1回目","venue":"イクスピアリ 2F セレブレーション・プラザ"},{"date":"2026-02-22","members":[],"note":"ミニライブ＆特典会","prefecture":"千葉県","source":"https://ukka.tokyo/schedule/4730?ym=202602&category=","time":"16:30","title":"＜TOWER RECORDS mini 舞浜イクスピアリ店＞オープン記念 ukka フリーライブ 2回目","venue":"イクスピアリ 2F セレブレーション・プラザ"},{"date":"2026-02-24","members":["茜空","結城りな","宮沢友"],"note":"1部・ukkaギター部","prefecture":"東京都","source":"https://ukka.tokyo/schedule/4669?ym=202602&category=","time":"14:00","title":"ukkaギター部ライブ「ukka chord」","venue":"原宿RUIDO"},{"date":"2026-02-24","members":[],"note":"2部・ワンマンライブ","prefecture":"東京都","source":"https://ukka.tokyo/schedule/4669?ym=202602&category=","time":"18:30","title":"ukka音楽会「ukkaり！春の音楽会」","venue":"原宿RUIDO"},{"date":"2026-02-28","members":["宮沢友"],"note":"宮沢友出演舞台（Aキャスト）。公演期間は2月28日〜3月8日で、本ファイルには2月分のみ収録","prefecture":"東京都","source":"https://www.red-theater.net/category/1334659.html?page=2","time":"19:00","title":"100点un・チョイス！第24回公演『白い星』","venue":"赤坂RED/THEATER"},{"date":"2026-03-01","title":"100点un・チョイス！第24回公演 舞台「白い星」","venue":"赤坂RED/THEATER","prefecture":"東京都","time":"14:00","members":["宮沢友"],"source":"https://www.red-theater.net/category/1334659.html?page=2","note":"宮沢友はAキャスト（賀東由佳役）。Aキャスト公演のみ収録"},{"date":"2026-03-04","title":"100点un・チョイス！第24回公演 舞台「白い星」","venue":"赤坂RED/THEATER","prefecture":"東京都","time":"14:00","members":["宮沢友"],"source":"https://www.red-theater.net/category/1334659.html?page=2","note":"宮沢友はAキャスト（賀東由佳役）。Aキャスト公演のみ収録"},{"date":"2026-03-05","title":"100点un・チョイス！第24回公演 舞台「白い星」","venue":"赤坂RED/THEATER","prefecture":"東京都","time":"19:00","members":["宮沢友"],"source":"https://www.red-theater.net/category/1334659.html?page=2","note":"宮沢友はAキャスト（賀東由佳役）。Aキャスト公演のみ収録。アフタートーク登壇"},{"date":"2026-03-07","title":"IDORISE!! FESTIVAL 2026","venue":"Spotify O-EAST","prefecture":"東京都","time":"14:55","members":[],"source":"https://idorisefes.jp/news/2815/","note":"渋谷9会場サーキット。ukka出演はSpotify O-EAST 14:55-15:25（公式タイムテーブル）"},{"date":"2026-03-08","title":"100点un・チョイス！第24回公演 舞台「白い星」","venue":"赤坂RED/THEATER","prefecture":"東京都","time":"12:30","members":["宮沢友"],"source":"https://www.red-theater.net/category/1334659.html?page=2","note":"宮沢友はAキャスト（賀東由佳役）。Aキャスト公演のみ収録"},{"date":"2026-03-08","title":"若菜こはる生誕ソロライブ「My Idol Story」","venue":"BLAZE GOTANDA","prefecture":"東京都","time":"14:00","members":["若菜こはる"],"source":"https://ukka.tokyo/schedule/4671?ym=202603&category=","note":"1部"},{"date":"2026-03-08","title":"100点un・チョイス！第24回公演 舞台「白い星」","venue":"赤坂RED/THEATER","prefecture":"東京都","time":"16:00","members":["宮沢友"],"source":"https://www.red-theater.net/category/1334659.html?page=2","note":"宮沢友はAキャスト（賀東由佳役）。Aキャスト公演のみ収録。千秋楽"},{"date":"2026-03-08","title":"茜空生誕ソロライブ「胡蝶之夢」","venue":"BLAZE GOTANDA","prefecture":"東京都","time":"18:00","members":["茜空"],"source":"https://ukka.tokyo/schedule/4671?ym=202603&category=","note":"2部"},{"date":"2026-03-15","title":"B.L.T. W LIVE PARTY 2026 SPRING","venue":"新宿LOFT","prefecture":"東京都","time":"14:05","members":[],"source":"https://ticketdive.com/event/bltwliveparty202603","note":"新宿3会場サーキット。イベント開演11:45、ukka出演は新宿LOFTで14:05頃"},{"date":"2026-03-15","title":"GIG TAKAHASHI FINAL TOUR〜10年間の感謝を込めて〜 東京2部","venue":"KANDA SQUARE HALL","prefecture":"東京都","time":"16:30","members":[],"source":"https://ukka.tokyo/schedule/4756?ym=202603&category=","note":"ukkaは東京2部に出演"},{"date":"2026-03-16","title":"アイふた vol.72","venue":"LOFT9 Shibuya","prefecture":"東京都","time":"19:00","members":["若菜こはる"],"source":"https://livepocket.jp/e/c1ehk","note":"トークイベント。会場観覧あり"},{"date":"2026-03-20","title":"Hello! Spring! ukka フリーライブ 1回目","venue":"ラゾーナ川崎プラザ 2Fルーファ広場 グランドステージ","prefecture":"神奈川県","time":"13:00","members":[],"source":"https://www.eventernote.com/events/466724","note":"ミニライブ＆特典会"},{"date":"2026-03-20","title":"Hello! Spring! ukka フリーライブ 2回目","venue":"ラゾーナ川崎プラザ 2Fルーファ広場 グランドステージ","prefecture":"神奈川県","time":"16:30","members":[],"source":"https://www.eventernote.com/events/466724","note":"ミニライブ＆特典会"},{"date":"2026-03-27","title":"ukka × Output 14th ANNIVERSARY OKINAWA ONEMAN LIVE Day1","venue":"Livehouse Output","prefecture":"沖縄県","time":"19:00","members":[],"source":"https://ukka.tokyo/schedule/4590?ym=202603&category=","note":""},{"date":"2026-03-28","title":"ukka × Output 14th ANNIVERSARY OKINAWA ONEMAN LIVE Day2","venue":"Livehouse Output","prefecture":"沖縄県","time":"18:00","members":[],"source":"https://ukka.tokyo/schedule/4590?ym=202603&category=","note":""},{"date":"2026-04-04","title":"ukkaフリーライブツアーinららぽーと立川立飛","venue":"ららぽーと立川立飛 2Fイベント広場","prefecture":"東京都","time":"13:00","members":[],"source":"https://tower.jp/store/event/2026/04/139003","note":"ミニライブ＆特典会。1回のみ"},{"date":"2026-04-05","title":"ukkaフリーライブツアーin大宮ステラタウン","venue":"大宮ステラタウン","prefecture":"埼玉県","time":"13:00","members":[],"source":"https://ja.wikipedia.org/wiki/Ukka","note":"ミニライブ＆特典会。1回のみ。葵るり欠席で6人出演"},{"date":"2026-04-06","title":"＠JAM×TALE in Hong Kong 2026 supported by KiwiBird Culture DAY1","venue":"CHAMAME","prefecture":"香港","time":"14:00","members":[],"source":"https://ticketdive.com/event/260406_atjam_tale","note":""},{"date":"2026-04-07","title":"＠JAM×TALE in Hong Kong 2026 supported by KiwiBird Culture DAY2 1部","venue":"TIDES","prefecture":"香港","time":"11:00","members":[],"source":"https://ticketdive.com/event/260407_atjam_tale","note":"ukkaは1部・2部とも出演"},{"date":"2026-04-07","title":"＠JAM×TALE in Hong Kong 2026 supported by KiwiBird Culture DAY2 2部","venue":"TIDES","prefecture":"香港","time":"17:35","members":[],"source":"https://ticketdive.com/event/260407_atjam_tale","note":"ukkaは1部・2部とも出演"},{"date":"2026-04-11","title":"ukkaフリーライブツアーinアーバンドッグららぽーと豊洲","venue":"アーバンドッグららぽーと豊洲 シーサイドデッキメインステージ","prefecture":"東京都","time":"13:00","members":[],"source":"https://ukka.tokyo/schedule/4788?ym=202604&category=live","note":"ミニライブ＆特典会。1回のみ"},{"date":"2026-04-12","title":"ukkaフリーライブツアーinららぽーと新三郷","venue":"ららぽーと新三郷 1Fスカイガーデンステージ","prefecture":"埼玉県","time":"13:00","members":[],"source":"https://yashion.jp/event/35838","note":"ミニライブ＆特典会。1回のみ"},{"date":"2026-04-15","title":"shibuya luisant Vol.48","venue":"Spotify O-WEST","prefecture":"東京都","time":"18:45","members":[],"source":"https://lp.p.pia.jp/event/music/461206/index.html","note":"yosugalaとのツーマンライブ"},{"date":"2026-04-18","title":"ukkaフリーライブツアーin仙台駅前EBeanS","venue":"仙台駅前EBeanS 10階屋上特設ステージ","prefecture":"宮城県","time":"13:00","members":[],"source":"https://sendai-tushin.jp/2026/04/17/post-498493/","note":"ミニライブ＆特典会。1回のみ"},{"date":"2026-04-19","title":"ukkaフリーライブツアーinららぽーと名古屋みなとアクルス","venue":"ららぽーと名古屋みなとアクルス 屋外イベントスペース デカゴン","prefecture":"愛知県","time":"13:00","members":[],"source":"https://tower.jp/store/event/2026/04/152002","note":"ミニライブ＆特典会。1回のみ。フリーライブツアーファイナル"},{"date":"2026-04-20","title":"ukka期別ライブ 1部「You gave me」","venue":"duo MUSIC EXCHANGE","prefecture":"東京都","time":"13:30","members":["宮沢友","若菜こはる"],"source":"https://ameblo.jp/ukka-official/entry-12963701525.html","note":""},{"date":"2026-04-20","title":"ukka期別ライブ 2部「りなるりちょっと早めの5周年ライブ〜memories〜」","venue":"duo MUSIC EXCHANGE","prefecture":"東京都","time":"16:45","members":["結城りな","葵るり"],"source":"https://ameblo.jp/ukka-official/entry-12963701525.html","note":""},{"date":"2026-04-20","title":"ukka期別ライブ 3部「桜エビ〜ず（本物）〜10年来のクラスメイト〜」","venue":"duo MUSIC EXCHANGE","prefecture":"東京都","time":"20:00","members":["村星りじゅ","茜空","芹澤もあ"],"source":"https://ameblo.jp/ukka-official/entry-12963701525.html","note":""},{"date":"2026-04-26","title":"ukkaFC限定 ukkiうき♡学校にいこうバスツアー！in 千葉","venue":"千葉県内（廃校舎を活用した施設）","prefecture":"千葉県","time":"","members":[],"source":"https://entame.knt.co.jp/tour/2026/04/ukka/","note":"FC限定日帰りバスツアー。集合・解散は東京駅、詳細スケジュールは最終案内のみで集合時刻未確認"},{"date":"2026-04-27","title":"ukka東名阪ツアー「Spread Your WINGS」東京公演 1部","venue":"Spotify O-WEST","prefecture":"東京都","time":"","members":[],"source":"https://ja.wikipedia.org/wiki/Ukka","note":"2部制の1部。開演時刻未確認"},{"date":"2026-04-27","title":"ukka東名阪ツアー「Spread Your WINGS」東京公演 2部","venue":"Spotify O-WEST","prefecture":"東京都","time":"19:00","members":[],"source":"https://www.eventernote.com/users/r_nyahaha/events/?year=2026&month=4","note":"2部制の2部"},{"date":"2026-04-30","title":"ukka野外ワンマンライブ「羽歌七星」","venue":"うみかぜ公園 特設野外ステージ","prefecture":"神奈川県","time":"18:00","members":[],"source":"https://www.eventernote.com/events/464836","note":"EARLY SUMMER FESTA 2026 -MUSIC AND BEER-内公演"},{"date":"2026-05-01","members":["茜空","芹澤もあ","宮沢友","若菜こはる"],"note":"夕方以降開催と発表。特典会のみのため1件","prefecture":"東京都","source":"https://ameblo.jp/for-ever-young/entry-12955353721.html","time":"","title":"茜空・芹澤もあ・宮沢友・若菜こはる 生誕衣装特典会","venue":"吉祥寺エクセルホテル東急 8階アンバサダールーム"},{"date":"2026-05-02","members":[],"note":"特典会のみのため1件。コラボドリンク販売は10:30〜17:30と案内されたが、イベント開始時刻は未確認","prefecture":"東京都","source":"https://ja.wikipedia.org/wiki/Ukka","time":"","title":"ukka春の大特典会まつり","venue":"吉祥寺エクセルホテル東急 8階アンバサダールーム"},{"date":"2026-05-09","members":[],"note":"2部制の1部。当初案内されていた5月17日・SPADE BOX公演から日程・会場が変更された","prefecture":"愛知県","source":"https://ja.wikipedia.org/wiki/Ukka","time":"","title":"ukka東名阪ツアー「Spread Your WINGS」愛知公演 1部","venue":"Lives NAGOYA"},{"date":"2026-05-09","members":[],"note":"2部制の2部","prefecture":"愛知県","source":"https://ja.wikipedia.org/wiki/Ukka","time":"","title":"ukka東名阪ツアー「Spread Your WINGS」愛知公演 2部","venue":"Lives NAGOYA"},{"date":"2026-05-12","members":[],"note":"開場17:30","prefecture":"東京都","source":"https://www.Eventernote.com/events/463726","time":"18:30","title":"私立恵比寿中学×ukka ツーマンライブ","venue":"Zepp Haneda (TOKYO)"},{"date":"2026-05-16","members":[],"note":"2部制の1部。開演時刻はチケット流通サイトの公演表示による","prefecture":"大阪府","source":"https://ja.wikipedia.org/wiki/Ukka","time":"14:30","title":"ukka東名阪ツアー「Spread Your WINGS」大阪公演 1部","venue":"ESAKA MUSE"},{"date":"2026-05-16","members":[],"note":"2部制の2部。東名阪ツアーファイナル","prefecture":"大阪府","source":"https://ja.wikipedia.org/wiki/Ukka","time":"","title":"ukka東名阪ツアー「Spread Your WINGS」大阪公演 2部","venue":"ESAKA MUSE"},{"date":"2026-05-17","members":[],"note":"5月2日の大特典会まつりの追加開催。特典会のみのため1件","prefecture":"東京都","source":"https://ja.wikipedia.org/wiki/Ukka","time":"","title":"ukka春の大特典会まつり（追加開催）","venue":"KFC Hall Annex"},{"date":"2026-05-24","members":[],"note":"開場17:00。本公演をもって解散","prefecture":"東京都","source":"https://www.eventernote.com/events/457699","time":"18:00","title":"ukkaラストワンマンライブ「Final Chapter」","venue":"Kanadevia Hall"}];
+var MEMBERS = [
+  {name:"箱推し",   color:"#ff5c9e", label:"箱推し（ピンク）",        colorLabel:"ピンク"},
+  {name:"村星りじゅ", color:"#3b82f6", label:"村星りじゅ（青）",        colorLabel:"青"},
+  {name:"茜空",     color:"#2ec4b6", label:"茜空（ターコイズ）",      colorLabel:"ターコイズ"},
+  {name:"芹澤もあ",  color:"#ffd93d", label:"芹澤もあ（黄色）",        colorLabel:"黄色"},
+  {name:"結城りな",  color:"#e63946", label:"結城りな（赤）",          colorLabel:"赤"},
+  {name:"葵るり",   color:"#b79ced", label:"葵るり（ラベンダー）",    colorLabel:"ラベンダー"},
+  {name:"宮沢友",   color:"#ff9f43", label:"宮沢友（オレンジ）",      colorLabel:"オレンジ"},
+  {name:"若菜こはる", color:"#ffffff", label:"若菜こはる（白）",        colorLabel:"白"}
+];
+var MEMBER_COLOR = {};
+MEMBERS.forEach(function(m){ MEMBER_COLOR[m.name]=m.color; });
+var SITE_URL = "https://sutapurokirakira.github.io/ukka-genba-2026/";
+var LS_KEY = "ukka-genba-2026-v1";
+var state = { checked:{}, name:"", oshi:"箱推し" };
+try {
+  var saved = JSON.parse(localStorage.getItem(LS_KEY) || "null");
+  if (saved) {
+    if (saved.checked) state.checked = saved.checked;
+    if (typeof saved.name === "string") state.name = saved.name.slice(0,20);
+    if (MEMBER_COLOR[saved.oshi]) state.oshi = saved.oshi;
+  }
+} catch(e) {}
+function save(){ try { localStorage.setItem(LS_KEY, JSON.stringify(state)); } catch(e) {} }
+var filter = { q:"", month:"", pref:"", onlyChecked:false };
+var WEEK = ["日","月","火","水","木","金","土"];
+var MONTH_COLORS = ["#5db9e8","#ff8fbc","#7fe3c3","#c9b6ff","#ffb38a"];
+function esc(s){ return String(s==null?"":s).replace(/[&<>\"']/g,function(c){
+  return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]; }); }
+
+document.getElementById("memberDots").innerHTML =
+  MEMBERS.slice(1).map(function(m){return '<i style="background:'+m.color+'" title="'+esc(m.name)+'"></i>';}).join("");
+
+/* ===== tabs ===== */
+var currentTab = "list";
+function setTab(name){
+  currentTab = name;
+  document.querySelectorAll("nav.tabs button").forEach(function(b){
+    b.setAttribute("aria-selected", String(b.getAttribute("data-tab")===name));
+  });
+  document.querySelectorAll(".panel").forEach(function(p){
+    p.classList.toggle("active", p.id==="panel-"+name);
+  });
+  if(name==="result"){ drawResult(); refreshPostPreview(); }
+  window.scrollTo({top:0, behavior:"smooth"});
+}
+document.querySelectorAll("nav.tabs button").forEach(function(b){
+  b.addEventListener("click",function(){ setTab(b.getAttribute("data-tab")); });
+});
+
+/* ===== member card ===== */
+var nameInput=document.getElementById("nameInput");
+var oshiSelect=document.getElementById("oshiSelect");
+oshiSelect.innerHTML = MEMBERS.map(function(m){
+  return '<option value="'+esc(m.name)+'">'+esc(m.label)+'</option>'; }).join("");
+nameInput.value = state.name;
+oshiSelect.value = state.oshi;
+function oshiMember(){
+  return MEMBERS.filter(function(x){return x.name===state.oshi;})[0] || MEMBERS[0];
+}
+function renderOshi(){
+  var m = oshiMember();
+  document.getElementById("oshiDot").style.background = m.color;
+  document.getElementById("oshiName").textContent = m.name;
+  document.getElementById("oshiColorLabel").textContent = m.colorLabel;
+}
+nameInput.addEventListener("input",function(){
+  state.name=nameInput.value.slice(0,20); save(); shareFile=null;
+  if(currentTab==="result"){ drawResult(); refreshPostPreview(); }
+});
+oshiSelect.addEventListener("change",function(){
+  state.oshi=oshiSelect.value; save(); renderOshi(); shareFile=null;
+  if(currentTab==="result"){ drawResult(); refreshPostPreview(); }
+});
+renderOshi();
+
+/* ===== filters ===== */
+var monthSelect=document.getElementById("monthSelect");
+for (var mo=1; mo<=5; mo++){
+  var o=document.createElement("option"); o.value=String(mo); o.textContent=mo+"月"; monthSelect.appendChild(o);
+}
+var prefSelect=document.getElementById("prefSelect");
+var allPrefs=[];
+EVENTS.forEach(function(e){ if(allPrefs.indexOf(e.prefecture)<0) allPrefs.push(e.prefecture); });
+allPrefs.sort(function(a,b){
+  return EVENTS.filter(function(e){return e.prefecture===b;}).length
+       - EVENTS.filter(function(e){return e.prefecture===a;}).length;
+});
+allPrefs.forEach(function(p){
+  var n=EVENTS.filter(function(e){return e.prefecture===p;}).length;
+  var o=document.createElement("option"); o.value=p; o.textContent=p+"（"+n+"）"; prefSelect.appendChild(o);
+});
+document.getElementById("searchInput").addEventListener("input",function(e){ filter.q=e.target.value.trim(); renderList(); });
+monthSelect.addEventListener("change",function(){ filter.month=monthSelect.value; renderList(); });
+prefSelect.addEventListener("change",function(){ filter.pref=prefSelect.value; renderList(); });
+var tabAll=document.getElementById("tabAll"), tabChecked=document.getElementById("tabChecked");
+function setFilterTab(only){
+  filter.onlyChecked=only;
+  tabAll.setAttribute("aria-pressed", String(!only));
+  tabChecked.setAttribute("aria-pressed", String(only));
+  renderList();
+}
+tabAll.addEventListener("click",function(){ setFilterTab(false); });
+tabChecked.addEventListener("click",function(){ setFilterTab(true); });
+
+var resetBtn=document.getElementById("resetBtn"), resetArmed=false, resetTimer=null;
+function disarm(){ resetArmed=false; resetBtn.classList.remove("armed"); resetBtn.textContent="記録をすべて消す"; }
+resetBtn.addEventListener("click",function(){
+  if(!resetArmed){
+    resetArmed=true; resetBtn.classList.add("armed");
+    resetBtn.textContent="もう一度押すと全て消えます";
+    resetTimer=setTimeout(disarm,4000);
+    return;
+  }
+  clearTimeout(resetTimer); disarm();
+  state.checked={}; state.name=""; state.oshi="箱推し";
+  nameInput.value=""; oshiSelect.value="箱推し";
+  save(); renderOshi(); shareFile=null; renderAll();
+});
+
+/* ===== stats ===== */
+function checkedEvents(){ return EVENTS.filter(function(e,i){ return state.checked[i]; }); }
+function stats(){
+  var list=checkedEvents(), days={}, prefs={};
+  list.forEach(function(e){ days[e.date]=1; prefs[e.prefecture]=(prefs[e.prefecture]||0)+1; });
+  return { count:list.length, days:Object.keys(days).length, prefs:prefs,
+           prefCount:Object.keys(prefs).length, list:list };
+}
+function setStat(key,val){
+  document.querySelectorAll('[data-stat="'+key+'"]').forEach(function(el){ el.textContent=val; });
+}
+function renderStats(){
+  var s=stats();
+  setStat("count",s.count); setStat("days",s.days); setStat("prefs",s.prefCount);
+  setStat("ofLine","全"+EVENTS.length+"件中 "+s.count+"件に参戦");
+  setStat("summaryLine",s.count+"現場 ／ "+s.days+"日 ／ "+s.prefCount+"地域");
+  var area=document.getElementById("prefArea");
+  if(s.count===0){
+    area.innerHTML='<p class="empty-note">まだスタンプが押されていません。<br>「現場一覧」で行った現場に参戦スタンプを押すと、ここに内訳が出ます。</p>';
+  } else {
+    var keys=Object.keys(s.prefs).sort(function(a,b){return s.prefs[b]-s.prefs[a];});
+    var max=s.prefs[keys[0]];
+    area.innerHTML='<div class="pref-bars">'+keys.map(function(p){
+      var pct=Math.max(6,Math.round(s.prefs[p]/max*100));
+      return '<div class="pref-bar"><span class="pn">'+esc(p)+'</span>'
+        +'<span class="track"><span class="fill" style="display:block;width:'+pct+'%"></span></span>'
+        +'<span class="pv">'+s.prefs[p]+'件</span></div>';
+    }).join("")+'</div>';
+  }
+  var monthly=[0,0,0,0,0];
+  s.list.forEach(function(e){ monthly[Number(e.date.slice(5,7))-1]++; });
+  var maxV=Math.max.apply(null,monthly.concat([1]));
+  var cols=monthly.map(function(v,i){
+    var h=v===0?5:Math.round(v/maxV*112);
+    return '<div class="mc-col'+(v===0?" zero":"")+'"><span class="v">'+(v>0?v:"")+'</span>'
+      +'<span class="bar" style="height:'+h+'px'+(v>0?';background:linear-gradient(180deg,'+MONTH_COLORS[i]+','+MONTH_COLORS[i]+')':"")+'"></span></div>';
+  }).join("");
+  var labels=monthly.map(function(v,i){ return '<span>'+(i+1)+'月</span>'; }).join("");
+  document.getElementById("monthChart").innerHTML =
+    '<div class="month-chart">'+cols+'</div><div class="mc-labels">'+labels+'</div>';
+}
+
+/* ===== list (同日は開演時刻順＝昼→夜) ===== */
+function matches(e,i){
+  if(filter.onlyChecked && !state.checked[i]) return false;
+  if(filter.month && Number(e.date.slice(5,7))!==Number(filter.month)) return false;
+  if(filter.pref && e.prefecture!==filter.pref) return false;
+  if(filter.q){
+    var hay=(e.title+" "+e.venue+" "+e.prefecture+" "+(e.members||[]).join(" ")).toLowerCase();
+    if(hay.indexOf(filter.q.toLowerCase())<0) return false;
+  }
+  return true;
+}
+function eventSortMinutes(e){
+  var m=(e.time||"").match(/(\d{1,2}):(\d{2})/);
+  if(m) return Number(m[1])*60+Number(m[2]);
+  var t=e.title+" "+(e.note||"");
+  if(/1部|1回目|昼/.test(t)) return 13*60;
+  if(/3部/.test(t)) return 20*60;
+  if(/2部|2回目|夜/.test(t)) return 17*60+30;
+  return 12*60;
+}
+var DISPLAY_ORDER=EVENTS.map(function(e,i){ return {e:e,i:i}; }).sort(function(a,b){
+  if(a.e.date!==b.e.date) return a.e.date<b.e.date?-1:1;
+  var diff=eventSortMinutes(a.e)-eventSortMinutes(b.e);
+  return diff!==0?diff:a.i-b.i;
+});
+function renderList(){
+  var html="", shown=0, curMonth=0, open=false;
+  DISPLAY_ORDER.forEach(function(item){
+    var e=item.e, i=item.i;
+    if(!matches(e,i)) return;
+    shown++;
+    var m=Number(e.date.slice(5,7)), d=Number(e.date.slice(8,10));
+    if(m!==curMonth){
+      if(open) html+='</div></section>';
+      curMonth=m; open=true;
+      var inMonth=EVENTS.filter(function(x){return Number(x.date.slice(5,7))===m;}).length;
+      var checkedInMonth=EVENTS.filter(function(x,j){return Number(x.date.slice(5,7))===m && state.checked[j];}).length;
+      html+='<section class="month"><div class="month-head">'
+        +'<span class="m-badge" style="background:'+MONTH_COLORS[m-1]+'"><span>'+m+'<small>月</small></span></span>'
+        +'<h3>'+m+'月の現場<small>全'+inMonth+'件</small></h3>'
+        +(checkedInMonth>0?'<span class="m-count">参戦 '+checkedInMonth+'件</span>':"")
+        +'</div><div class="timeline">';
+    }
+    var dowIdx=new Date(e.date+"T00:00:00").getDay();
+    var dow=WEEK[dowIdx];
+    var checked=!!state.checked[i];
+    var meta='<span class="pref">'+esc(e.prefecture)+'</span>';
+    if(e.time) meta+='　開演 '+esc(e.time);
+    if(e.venue) meta+=' ／ '+esc(e.venue);
+    if(e.source) meta+='　<a href="'+esc(e.source)+'" target="_blank" rel="noopener">出典</a>';
+    var chips="";
+    if(e.members && e.members.length){
+      chips='<div class="chips">'+e.members.map(function(name){
+        return '<span class="chip"><i style="background:'+(MEMBER_COLOR[name]||"#ccc")+'"></i>'+esc(name)+'</span>';
+      }).join("")+'</div>';
+    }
+    var note=e.note?'<div class="note-line">'+esc(e.note)+'</div>':"";
+    html+='<article class="event'+(checked?" checked":"")+'" data-idx="'+i+'">'
+      +'<div class="date"><span class="d">'+d+'</span><br><span class="w'+(dowIdx===0?" sun":dowIdx===6?" sat":"")+'">'+dow+'曜</span></div>'
+      +'<div class="body"><div class="title">'+esc(e.title)+'</div>'
+      +'<div class="meta">'+meta+'</div>'+note+chips+'</div>'
+      +'<button type="button" class="stamp" data-stamp="'+i+'" aria-pressed="'+String(checked)+'" '
+      +'aria-label="'+esc(e.title)+' に'+(checked?"参戦済み。押すと取り消し":"参戦スタンプを押す")+'">'
+      +'<span>参戦<small>'+(checked?"STAMPED":"押す")+'</small></span></button>'
+      +'</article>';
+  });
+  if(open) html+='</div></section>';
+  if(shown===0){
+    html='<p class="no-result">条件に合う現場がありません。<br>探し方や絞り込みを変えてみてください。</p>';
+  }
+  document.getElementById("eventList").innerHTML=html;
+  document.getElementById("countLine").textContent=shown+"件を表示中 ／ 対象は全"+EVENTS.length+"件（2026年1〜5月）";
+}
+document.getElementById("eventList").addEventListener("click",function(ev){
+  var btn=ev.target.closest ? ev.target.closest("button[data-stamp]") : null;
+  if(!btn) return;
+  var i=btn.getAttribute("data-stamp");
+  var nowChecked=!state.checked[i];
+  if(nowChecked) state.checked[i]=1; else delete state.checked[i];
+  save(); shareFile=null; renderStats();
+  renderList();
+  if(nowChecked){
+    var fresh=document.querySelector('.event[data-idx="'+i+'"]');
+    if(fresh) fresh.classList.add("just-stamped");
+  }
+  var freshBtn=document.querySelector('button[data-stamp="'+i+'"]');
+  if(freshBtn) freshBtn.focus({preventScroll:true});
+});
+function renderAll(){ renderStats(); renderList(); if(currentTab==="result"){ drawResult(); refreshPostPreview(); } }
+
+/* ===== result image ===== */
+var TILE = {
+  "北海道":[12,0],"青森県":[12,1],"秋田県":[11,2],"岩手県":[12,2],
+  "山形県":[11,3],"宮城県":[12,3],"新潟県":[9,4],"富山県":[8,4],
+  "石川県":[7,4],"福島県":[11,4],"福井県":[6,5],"長野県":[8,5],
+  "群馬県":[9,5],"栃木県":[10,5],"茨城県":[11,5],"滋賀県":[7,6],
+  "岐阜県":[8,7],"埼玉県":[10,6],"京都府":[6,6],"山梨県":[9,7],
+  "東京都":[10,7],"千葉県":[11,7],"兵庫県":[5,6],"大阪府":[6,7],
+  "愛知県":[8,8],"静岡県":[9,8],"神奈川県":[10,8],"鳥取県":[4,6],
+  "島根県":[3,6],"岡山県":[4,7],"広島県":[3,7],"山口県":[2,7],
+  "奈良県":[6,8],"三重県":[7,8],"和歌山県":[6,9],"香川県":[4,8],
+  "愛媛県":[3,8],"徳島県":[4,9],"高知県":[3,9],"福岡県":[1,8],
+  "大分県":[2,8],"佐賀県":[0,8],"熊本県":[1,9],"宮崎県":[2,9],
+  "長崎県":[0,9],"鹿児島県":[1,10],"沖縄県":[0,11]
+};
+function shortPref(p){ if(p==="北海道") return "北海"; return p.replace(/[都府県]$/,""); }
+function luminance(hex){
+  var n=parseInt(hex.slice(1),16);
+  return (0.299*((n>>16)&255)+0.587*((n>>8)&255)+0.114*(n&255))/255;
+}
+function rr(ctx,x,y,w,h,r){
+  ctx.beginPath();
+  ctx.moveTo(x+r,y);
+  ctx.arcTo(x+w,y,x+w,y+h,r); ctx.arcTo(x+w,y+h,x,y+h,r);
+  ctx.arcTo(x,y+h,x,y,r); ctx.arcTo(x,y,x+w,y,r);
+  ctx.closePath();
+}
+function drawCloud(ctx,x,y,s,alpha){
+  ctx.save(); ctx.globalAlpha=alpha; ctx.fillStyle="#ffffff";
+  ctx.beginPath();
+  ctx.ellipse(x,y,70*s,30*s,0,0,Math.PI*2);
+  ctx.ellipse(x-38*s,y+8*s,44*s,24*s,0,0,Math.PI*2);
+  ctx.ellipse(x+42*s,y+8*s,48*s,25*s,0,0,Math.PI*2);
+  ctx.ellipse(x-8*s,y-24*s,46*s,34*s,0,0,Math.PI*2);
+  ctx.fill(); ctx.restore();
+}
+function drawStar(ctx,x,y,r,color){
+  ctx.save(); ctx.fillStyle=color; ctx.beginPath();
+  for(var k=0;k<10;k++){
+    var ang=-Math.PI/2+k*Math.PI/5, rad=(k%2===0)?r:r*0.45;
+    var px=x+Math.cos(ang)*rad, py=y+Math.sin(ang)*rad;
+    if(k===0) ctx.moveTo(px,py); else ctx.lineTo(px,py);
+  }
+  ctx.closePath(); ctx.fill(); ctx.restore();
+}
+function drawHeart(ctx,x,y,s,color){
+  ctx.save(); ctx.fillStyle=color; ctx.translate(x,y); ctx.scale(s,s);
+  ctx.beginPath();
+  ctx.moveTo(0,10);
+  ctx.bezierCurveTo(-22,-8,-12,-26,0,-14);
+  ctx.bezierCurveTo(12,-26,22,-8,0,10);
+  ctx.fill(); ctx.restore();
+}
+var FONT='"M PLUS Rounded 1c","Hiragino Maru Gothic ProN",sans-serif';
+function drawResult(){
+  var canvas=document.getElementById("resultCanvas");
+  var ctx=canvas.getContext("2d");
+  var W=canvas.width,H=canvas.height;
+  var s=stats(), m=oshiMember();
+  var accent=m.color;
+  var accentText = luminance(accent)>0.78 ? "#e0447f" : accent;
+  var onAccent = luminance(accent)>0.62 ? "#5b3a4a" : "#ffffff";
+
+  var grad=ctx.createLinearGradient(0,0,0,H);
+  grad.addColorStop(0,"#ffe3ef"); grad.addColorStop(0.35,"#fff5f9"); grad.addColorStop(1,"#fffafd");
+  ctx.fillStyle=grad; ctx.fillRect(0,0,W,H);
+  drawCloud(ctx,150,120,1.15,0.95); drawCloud(ctx,930,210,0.95,0.9);
+  drawCloud(ctx,120,1760,1.0,0.85); drawCloud(ctx,950,1880,1.2,0.9);
+  drawStar(ctx,880,96,26,"#ffd93d"); drawStar(ctx,120,330,18,"#ff9ec4");
+  drawStar(ctx,960,470,16,"#8fd3ff"); drawStar(ctx,86,720,15,"#c9b6ff");
+  drawStar(ctx,980,1420,20,"#ffd93d"); drawHeart(ctx,150,520,1.1,"#ff9ec4");
+  drawHeart(ctx,930,1080,0.9,"#ffb3d1");
+
+  ctx.textAlign="center";
+  /* ribbon */
+  ctx.fillStyle="#ff5c9e"; rr(ctx,W/2-190,64,380,58,29); ctx.fill();
+  ctx.fillStyle="#fff"; ctx.font="800 30px "+FONT;
+  ctx.fillText("♡ GENBA TECHO ♡",W/2,103);
+  /* title */
+  ctx.font="800 96px "+FONT;
+  ctx.fillStyle="#ffd3e4"; ctx.fillText("ukka 現場手帖",W/2+5,225);
+  ctx.fillStyle="#ff5c9e"; ctx.fillText("ukka 現場手帖",W/2,220);
+  ctx.font="800 52px "+FONT; ctx.fillStyle="#38b6d3";
+  ctx.fillText("2 0 2 6",W/2,292);
+  /* member dots */
+  MEMBERS.slice(1).forEach(function(mm,i){
+    var x=W/2+(i-3)*58;
+    ctx.beginPath(); ctx.arc(x,338,19,0,Math.PI*2);
+    ctx.fillStyle=mm.color; ctx.fill();
+    ctx.lineWidth=5; ctx.strokeStyle="#ffffff"; ctx.stroke();
+    ctx.lineWidth=2; ctx.strokeStyle="#ffd3e4"; ctx.stroke();
+  });
+  /* name + oshi */
+  var nameLine=(state.name?state.name+" の":"わたしの")+"現場記録";
+  ctx.font="800 46px "+FONT; ctx.fillStyle="#5b3a4a";
+  ctx.fillText(nameLine,W/2,424);
+  ctx.font="700 34px "+FONT; ctx.fillStyle="#9a7285";
+  var oshiLine="推しメン："+m.name+"（"+m.colorLabel+"）";
+  ctx.fillText(oshiLine,W/2,478);
+  var ow=ctx.measureText(oshiLine).width;
+  ctx.beginPath(); ctx.arc(W/2-ow/2-34,466,16,0,Math.PI*2);
+  ctx.fillStyle=accent; ctx.fill();
+  ctx.lineWidth=4; ctx.strokeStyle="#fff"; ctx.stroke();
+  ctx.lineWidth=2; ctx.strokeStyle="#ffd3e4"; ctx.stroke();
+
+  /* big numbers card */
+  ctx.fillStyle="#ffffff"; rr(ctx,70,520,W-140,240,44); ctx.fill();
+  ctx.lineWidth=5; ctx.strokeStyle="#ffd3e4"; ctx.stroke();
+  var cols=[
+    {v:s.count,lab:"参戦した現場",c:"#ff5c9e"},
+    {v:s.days,lab:"日参加",c:"#1fbfa5"},
+    {v:s.prefCount,lab:"都道府県・地域",c:"#8b6fe8"}
+  ];
+  cols.forEach(function(col,i){
+    var cx=W/2+(i-1)*300;
+    ctx.font="800 104px "+FONT; ctx.fillStyle=col.c;
+    ctx.fillText(String(col.v),cx,652);
+    ctx.font="800 30px "+FONT; ctx.fillStyle="#9a7285";
+    ctx.fillText(col.lab,cx,708);
+    if(i<2){
+      ctx.strokeStyle="#ffe3ef"; ctx.lineWidth=4;
+      ctx.beginPath(); ctx.moveTo(cx+150,566); ctx.lineTo(cx+150,716); ctx.stroke();
+    }
+  });
+  ctx.font="700 30px "+FONT; ctx.fillStyle="#9a7285";
+  ctx.fillText("全"+EVENTS.length+"現場中 "+s.count+"現場に参戦",W/2,812);
+
+  /* map card */
+  ctx.fillStyle="#ffffff"; rr(ctx,70,850,W-140,660,44); ctx.fill();
+  ctx.lineWidth=5; ctx.strokeStyle="#ffd3e4"; ctx.stroke();
+  ctx.font="800 36px "+FONT; ctx.fillStyle="#5b3a4a"; ctx.textAlign="left";
+  ctx.fillText("♡ 行った地域マップ",120,918);
+  ctx.textAlign="center";
+  var tile=56, gap=5, mapX=140, mapY=948;
+  Object.keys(TILE).forEach(function(p){
+    var gx=TILE[p][0], gy=TILE[p][1];
+    var x=mapX+gx*(tile+gap), y=mapY+gy*40;
+    var hit=(s.prefs[p]||0)>0;
+    ctx.fillStyle=hit?accent:"#ffeef5";
+    rr(ctx,x,y,tile,36,11); ctx.fill();
+    ctx.lineWidth=hit?3:2; ctx.strokeStyle=hit?"#ff8fbc":"#ffd3e4"; ctx.stroke();
+    ctx.font="800 19px "+FONT;
+    ctx.fillStyle=hit?onAccent:"#d8a7bd";
+    ctx.fillText(shortPref(p),x+tile/2,y+25);
+    if(hit && s.prefs[p]>1){
+      ctx.beginPath(); ctx.arc(x+tile-4,y+4,15,0,Math.PI*2);
+      ctx.fillStyle="#ff5c9e"; ctx.fill();
+      ctx.lineWidth=3; ctx.strokeStyle="#fff"; ctx.stroke();
+      ctx.font="800 18px "+FONT; ctx.fillStyle="#fff";
+      ctx.fillText(String(s.prefs[p]),x+tile-4,y+11);
+    }
+  });
+  /* Hong Kong badge outside the map */
+  var hk=s.prefs["香港"]||0;
+  var bx=120, by=1436;
+  ctx.fillStyle=hk>0?accent:"#ffeef5";
+  rr(ctx,bx,by,300,54,27); ctx.fill();
+  ctx.lineWidth=3; ctx.strokeStyle=hk>0?"#ff8fbc":"#ffd3e4"; ctx.stroke();
+  ctx.font="800 28px "+FONT; ctx.fillStyle=hk>0?onAccent:"#d8a7bd";
+  ctx.fillText("✈ 香港"+(hk>0?" "+hk+"件":""),bx+150,by+37);
+  ctx.font="700 24px "+FONT; ctx.fillStyle="#9a7285"; ctx.textAlign="right";
+  ctx.fillText("数字は参戦した現場数",W-120,by+37);
+  ctx.textAlign="center";
+
+  /* monthly bars */
+  ctx.fillStyle="#ffffff"; rr(ctx,70,1545,W-140,270,44); ctx.fill();
+  ctx.lineWidth=5; ctx.strokeStyle="#ffd3e4"; ctx.stroke();
+  ctx.font="800 36px "+FONT; ctx.fillStyle="#5b3a4a"; ctx.textAlign="left";
+  ctx.fillText("★ 月別の参戦（1〜5月）",120,1613);
+  ctx.textAlign="center";
+  var monthly=[0,0,0,0,0];
+  s.list.forEach(function(e){ monthly[Number(e.date.slice(5,7))-1]++; });
+  var maxV=Math.max.apply(null,monthly.concat([1]));
+  var baseY=1761, chartH=96;
+  ctx.strokeStyle="#ffd3e4"; ctx.lineWidth=4;
+  ctx.beginPath(); ctx.moveTo(130,baseY); ctx.lineTo(W-130,baseY); ctx.stroke();
+  monthly.forEach(function(v,i){
+    var cx=210+i*165;
+    var h=v===0?8:Math.max(16,Math.round(v/maxV*chartH));
+    ctx.fillStyle=v===0?"#ffeef5":MONTH_COLORS[i];
+    rr(ctx,cx-46,baseY-h,92,h,14); ctx.fill();
+    if(v>0){
+      ctx.font="800 32px "+FONT; ctx.fillStyle="#e0447f";
+      ctx.fillText(String(v),cx,baseY-h-14);
+    }
+    ctx.font="800 28px "+FONT; ctx.fillStyle="#9a7285";
+    ctx.fillText((i+1)+"月",cx,baseY+42);
+  });
+
+  ctx.font="800 30px "+FONT; ctx.fillStyle=accentText;
+  ctx.fillText("#ukka 現場手帖 2026",W/2,1872);
+  ctx.font="700 25px "+FONT; ctx.fillStyle="#9a7285";
+  ctx.fillText(SITE_URL.replace("https://",""),W/2,1916);
+
+  prepareShareFile();
+}
+
+/* ===== share / save / copy ===== */
+function postText(){
+  var s=stats(), m=oshiMember();
+  var head=state.name?state.name+"の":"わたしの";
+  return head+"ukka現場記録 2026 ♡\n"
+    +"参戦 "+s.count+"現場 ／ "+s.days+"日 ／ "+s.prefCount+"地域\n"
+    +"推しメン："+m.name+"（"+m.colorLabel+"）\n"
+    +"#ukka 現場手帖 2026\n"+SITE_URL;
+}
+function refreshPostPreview(){
+  document.getElementById("postPreview").textContent=postText();
+}
+var shareFile=null, shareTimer=null;
+function prepareShareFile(){
+  clearTimeout(shareTimer);
+  shareTimer=setTimeout(function(){
+    var canvas=document.getElementById("resultCanvas");
+    if(!canvas.toBlob) return;
+    canvas.toBlob(function(blob){
+      if(!blob) return;
+      try{ shareFile=new File([blob],"ukka-genba-techo-2026.png",{type:"image/png"}); }
+      catch(e){ shareFile=null; }
+    },"image/png");
+  },60);
+}
+function canShareFile(file){
+  if(!navigator.share || !navigator.canShare || !file) return false;
+  try{ return navigator.canShare({files:[file]}); }catch(e){ return false; }
+}
+function downloadPng(file){
+  var canvas=document.getElementById("resultCanvas");
+  function done(url){
+    var a=document.createElement("a");
+    a.href=url; a.download="ukka-genba-techo-2026.png";
+    document.body.appendChild(a); a.click(); a.remove();
+  }
+  if(file){ done(URL.createObjectURL(file)); return; }
+  if(canvas.toBlob){
+    canvas.toBlob(function(blob){
+      if(blob) done(URL.createObjectURL(blob));
+      else done(canvas.toDataURL("image/png"));
+    },"image/png");
+  } else done(canvas.toDataURL("image/png"));
+}
+function fallbackShare(msg){
+  downloadPng(shareFile);
+  var intent="https://twitter.com/intent/tweet?text="+encodeURIComponent(postText());
+  window.open(intent,"_blank","noopener");
+  msg.textContent="画像を保存して、投稿画面を開きました。保存した画像を添付して投稿してください。";
+}
+document.getElementById("shareResult").addEventListener("click",function(){
+  var msg=document.getElementById("shareMsg");
+  drawResult(); refreshPostPreview();
+  var text=postText();
+  if(canShareFile(shareFile)){
+    navigator.share({files:[shareFile],text:text}).then(function(){
+      msg.textContent="共有しました。";
+    }).catch(function(err){
+      if(err && err.name==="AbortError"){ msg.textContent=""; return; }
+      fallbackShare(msg);
+    });
+    return;
+  }
+  if(navigator.share && typeof File!=="undefined"){
+    var canvas=document.getElementById("resultCanvas");
+    if(canvas.toBlob){
+      canvas.toBlob(function(blob){
+        if(!blob){ fallbackShare(msg); return; }
+        var fresh=null;
+        try{ fresh=new File([blob],"ukka-genba-techo-2026.png",{type:"image/png"}); }catch(e){}
+        if(fresh && canShareFile(fresh)){
+          shareFile=fresh;
+          navigator.share({files:[fresh],text:text}).then(function(){
+            msg.textContent="共有しました。";
+          }).catch(function(err){
+            if(err && err.name==="AbortError"){ msg.textContent=""; return; }
+            fallbackShare(msg);
+          });
+        } else fallbackShare(msg);
+      },"image/png");
+      return;
+    }
+  }
+  fallbackShare(msg);
+});
+document.getElementById("savePng").addEventListener("click",function(){
+  drawResult();
+  downloadPng(shareFile);
+  document.getElementById("shareMsg").textContent="PNG画像を保存しました。";
+});
+document.getElementById("copyText").addEventListener("click",function(){
+  var msg=document.getElementById("shareMsg");
+  refreshPostPreview();
+  function ok(){ msg.textContent="投稿文をコピーしました。"; }
+  if(navigator.clipboard && navigator.clipboard.writeText){
+    navigator.clipboard.writeText(postText()).then(ok).catch(function(){
+      msg.textContent="コピーできませんでした。下の投稿文を長押しでコピーしてください。";
+    });
+  } else {
+    msg.textContent="コピーできませんでした。下の投稿文を長押しでコピーしてください。";
+  }
+});
+
+renderAll();
+if(document.fonts && document.fonts.ready) document.fonts.ready.then(function(){
+  if(currentTab==="result") drawResult();
+});
+</script>
+</body>
+</html>
